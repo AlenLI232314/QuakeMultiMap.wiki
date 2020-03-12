@@ -13,7 +13,18 @@ This design is for letting the players get back to the fight as soon as possible
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vRFcq_ADHT_AtW8vWcShf34dT7gwThmBJ65iYxSzJnHNwlp1Sd5wU7k6K_iHI0CA1L-B0wpcT6GC-1T/pub?w=960&h=720)
 
+
 2020/03/04
 Grey Box done, Doing simple playtests with some of the classmates.
+
+2020/03/07
+Based on the Videos on Canvas and Feedbacks from classmates, adjusting the lighting and the whole environment.
+Added 4 columns in the room as cover, for more gameplay methods, added a bridge and portal(Not working yet).
+The portal tool hasn't been found in the kit, still doing research.
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vRBCVxk-tkE3zp23hx5gSVsofNvDKoSlxwWamodqvUu1NCB59dn1m2urme57UvSzzOk0TbB6wPWclx4/pub?w=960&h=720)
+
+
+
 
 
