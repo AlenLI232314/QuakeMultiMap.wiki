@@ -31,7 +31,8 @@ Note:
 -Lighting needs to be stronger.
 -More items should be included.
 -The Portal needs to be fixed.
-Here are the feedbacks from players.![](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&AnalyzerToken=S5FYjCoMYUFeTy5x7NbwmVtkhSsfmfoW)
+Here are the feedbacks from players.
+![](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&AnalyzerToken=S5FYjCoMYUFeTy5x7NbwmVtkhSsfmfoW)
 
 
 2020/03/27
