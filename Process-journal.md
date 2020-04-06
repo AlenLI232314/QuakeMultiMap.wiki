@@ -36,11 +36,14 @@ The form of Feedback is down below.
 [PlayTestFeedBackForm](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&AnalyzerToken=S5FYjCoMYUFeTy5x7NbwmVtkhSsfmfoW)
 
 2020/03/27
+Finished a second PlayTest, people liked how I decided to put more weapons and made the map have more scale-spaces to play with.
 Reworked with 2D top-down.
 Changed the map layout for more gameplay options.
 Added more weapons on the map.
 
 2020/04/04
+The third PlayTest, Players felt like the map didn't change much compared to last time, but all agree that the map is simple and suitable for the fast deathmatch games.
+Playable Alpha done.
 Improved the lighting, changed the weapon type for the reward.
 Redesigned the gameplay process, make the game last longer.
 
