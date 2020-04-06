@@ -24,6 +24,24 @@ The portal tool hasn't been found in the kit, still doing research.
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vRBCVxk-tkE3zp23hx5gSVsofNvDKoSlxwWamodqvUu1NCB59dn1m2urme57UvSzzOk0TbB6wPWclx4/pub?w=960&h=720)
 
+2020/03/20
+Ran a playtest with roommates, got feedbacks from 3 people.
+Note:
+-Characters did not respawn after death, need to rework with info_deathmatch.
+-Lighting need to be stronger.
+-More items should be included.
+-The Portal needs to be fixed.
+
+
+2020/03/27
+Reworked with 2D top-down.
+Changed the map layout for more gameplay options.
+Added more weapons on the map.
+
+2020/04/04
+Improved the lighting, changed the weapon type for the reward.
+Redesigned the gameplay process, make the game last longer.
+
 
 
 
