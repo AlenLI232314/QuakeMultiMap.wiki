@@ -47,6 +47,14 @@ Playable Alpha done.
 Improved the lighting, changed the weapon type for the reward.
 Redesigned the gameplay process, make the game last longer.
 
+2020/04/09
+The fourth Playtest, Players said that it was too easy to kill the rest of the players once someone steps on the high ground on the map, need to make some arrangements about that.
+The Map doesn't have music on, Fixed.
+Map title has been nail as Hit_Run_Room.
+Here are some new feedback results.
+
+
+
 
 
 
