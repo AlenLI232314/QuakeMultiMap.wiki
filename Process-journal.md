@@ -54,7 +54,9 @@ Here are some new feedback results.
 
 [NewPlayTestFeedBack](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&AnalyzerToken=S5FYjCoMYUFeTy5x7NbwmVtkhSsfmfoW)
 
-
+2020/04/11
+Added a little bit feature and adjusted some small details of weapons.
+Checked with Vis
 
 
 
