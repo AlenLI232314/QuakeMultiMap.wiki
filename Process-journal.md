@@ -52,8 +52,8 @@ The fourth Playtest, Players said that it was too easy to kill the rest of the p
 The Map doesn't have music on, Fixed.
 Map title has been nail as Hit_Run_Room.
 Here are some new feedback results.
-[NewPlaytestResult](https://forms.office.com/Pages/DesignPage.aspx?origin=OfficeDotCom&route=OfficeHome&lang=zh-TW#Analysis=true&FormId=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&TopView=SurveyResults)
 
+[NewPlayTestFeedBack](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjchiG4fq8oRAkaGGa7Vn8i5UNU5KTzhWSzQ0NlNMTlkxRFVROVpRVFQ5WS4u&AnalyzerToken=S5FYjCoMYUFeTy5x7NbwmVtkhSsfmfoW)
 
 
 
