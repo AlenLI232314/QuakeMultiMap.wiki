@@ -42,7 +42,7 @@ Added more weapons on the map.
 
 2020/04/04
 The third PlayTest, Players felt like the map didn't change much compared to last time, but all agree that the map is simple and suitable for the fast deathmatch games.
-Playable Alpha done.
+Playable Alpha finished.
 Improved the lighting, changed the weapon type for the reward.
 Redesigned the gameplay process, make the game last longer.
 
@@ -56,7 +56,8 @@ Here are some new feedback results.
 
 2020/04/11
 Added a little bit feature and adjusted some small details of weapons.
-Checked with Vis
+Checked with Vis.
+Ready to release.
 
 
 
